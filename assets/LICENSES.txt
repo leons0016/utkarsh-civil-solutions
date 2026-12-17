@@ -1,0 +1,16 @@
+Third-party resources used on this website
+
+Archivo typeface (assets/fonts)
+  Copyright The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  Licensed under the SIL Open Font License, Version 1.1
+  https://openfontlicense.org
+
+Lucide icons (inline SVG in the pages)
+  Copyright (c) Lucide Contributors. ISC License.
+  https://lucide.dev/license
+
+WhatsApp glyph from Simple Icons (inline SVG), CC0 1.0
+  https://simpleicons.org
+
+All drawings, 3D views, logos and photographs are the property of
+Utkarsh Civil Solutions.
